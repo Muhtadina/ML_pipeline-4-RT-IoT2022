@@ -1,7 +1,7 @@
 # RT-IoT2022 - IoT Network Traffic and Attack Classification
 # Recommended Python: 3.11
-# Minimum versions are suggested compatibility baselines,
-# not a snapshot of the original experimental environment.
+# Minimum versions are suggested compatibility baselines.
+
 
 # Data processing
 numpy>=1.26
